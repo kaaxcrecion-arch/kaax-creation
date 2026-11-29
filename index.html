@@ -122,7 +122,7 @@
   .section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,4vw,52px);font-weight:300;line-height:1.2;margin-bottom:20px}
   .section-sub{font-size:15px;opacity:.6;max-width:500px;margin:0 auto;line-height:1.8}
   .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;max-width:1300px;margin:0 auto}
-  .service-card{position:relative;overflow:hidden;cursor:pointer;aspect-ratio:2/3}
+  .service-card{position:relative;overflow:hidden;cursor:pointer;aspect-ratio:2/3;display:block;text-decoration:none;color:inherit}
   .service-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;filter:brightness(.6)}
   .service-card:hover img{transform:scale(1.08);filter:brightness(.4)}
   .service-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(13,13,13,.9) 0%,transparent 60%);display:flex;flex-direction:column;justify-content:flex-end;padding:36px;transition:all .4s}
@@ -374,7 +374,7 @@
           "name": "¿Cuánto cuesta una cocina integral a medida en Playa del Carmen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ka'ax Création trabaja a partir de 200,000 MXN para una cocina integral completa. El presupuesto varía según los metros lineales, los materiales elegidos (madera maciza, MDF lacado, chapa), el número de módulos y los accesorios integrados. Proyectos de alta gama van de 400,000 a 1,500,000 MXN. Ka'ax Création garantiza la calidad artesanal europea en cada proyecto."
+            "text": "Ka'ax Création trabaja a partir de 200,000 MXN para una cocina integral completa. El presupuesto varía según los metros lineales, los materiales elegidos (melamina europea, granito, piedra tecnológica), el número de módulos y los accesorios integrados. Proyectos de alta gama van de 400,000 a 1,500,000 MXN. Ka'ax Création garantiza la calidad artesanal europea en cada proyecto."
           }
         },
         {
@@ -507,7 +507,7 @@
     <span class="ticker-item">🪵 Muebles a medida<span class="ticker-dot"></span></span>
     <span class="ticker-item">✨ Acabados europeos<span class="ticker-dot"></span></span>
     <span class="ticker-item">🪞 Armarios empotrados<span class="ticker-dot"></span></span>
-    <span class="ticker-item">🪵 Madera maciza europea<span class="ticker-dot"></span></span>
+    <span class="ticker-item">✨ Melamina europea de calidad<span class="ticker-dot"></span></span>
     <span class="ticker-item">🔐 Espacios de discreción<span class="ticker-dot"></span></span>
     <span class="ticker-item">🪵 Cocinas de alta gama<span class="ticker-dot"></span></span>
     <span class="ticker-item">🪞 Dressing room personalizado<span class="ticker-dot"></span></span>
@@ -520,7 +520,7 @@
     <span class="ticker-item">🪵 Muebles a medida<span class="ticker-dot"></span></span>
     <span class="ticker-item">✨ Carpintería de lujo<span class="ticker-dot"></span></span>
     <span class="ticker-item">🪞 Armarios empotrados<span class="ticker-dot"></span></span>
-    <span class="ticker-item">🏡 Madera maciza europea<span class="ticker-dot"></span></span>
+    <span class="ticker-item">🏡 Granito y piedra tecnológica<span class="ticker-dot"></span></span>
     <span class="ticker-item">🔐 Espacios de discreción<span class="ticker-dot"></span></span>
     <span class="ticker-item">🪵 Cocinas de alta gama<span class="ticker-dot"></span></span>
     <span class="ticker-item">✨ Acabados europeos<span class="ticker-dot"></span></span>
@@ -580,16 +580,16 @@
     <p class="section-sub">Cada pieza es única, fabricada a medida en nuestro taller de Playa del Carmen</p>
   </div>
   <div class="services-grid">
-    <div class="service-card">
+    <a href="cocinas-a-medida/" class="service-card" aria-label="Cocinas a medida">
       <img src="images/new-cuisine-marbre.jpg" alt="Cocina de lujo con isla de mármol Calacatta y gabinetes negros mate — Ka'ax Creación" loading="lazy" width="400" height="600">
       <div class="service-overlay">
         <div class="service-num">01</div>
         <div class="service-name">Cocinas a medida</div>
-        <div class="service-desc">Cocina europea de lujo, totalmente personalizada. Madera maciza, mármol, acabados premium.</div>
+        <div class="service-desc">Cocina europea de lujo, totalmente personalizada. Melamina de calidad, granito y piedra tecnológica, acabados premium.</div>
         <div class="service-arrow" aria-hidden="true">→</div>
       </div>
-    </div>
-    <div class="service-card">
+    </a>
+    <a href="closets-y-vestidores/" class="service-card" aria-label="Vestidores & Armarios">
       <img src="images/service-vestidor.jpg" alt="Vestidor a lamas de madera natural piso a techo con iluminación integrada — Ka'ax Creación" loading="lazy" width="400" height="600">
       <div class="service-overlay">
         <div class="service-num">02</div>
@@ -597,8 +597,8 @@
         <div class="service-desc">Espacios de almacenaje lujosos, piso a techo. Compartimentos discretos integrados a pedido.</div>
         <div class="service-arrow" aria-hidden="true">→</div>
       </div>
-    </div>
-    <div class="service-card">
+    </a>
+    <a href="realizaciones/" class="service-card" aria-label="Muebles a medida">
       <img src="images/new-chambre-gris.jpg" alt="Armario integrado con espacio TV y cómoda en acabado gris mat — Ka'ax Creación" loading="lazy" width="400" height="600">
       <div class="service-overlay">
         <div class="service-num">03</div>
@@ -606,8 +606,8 @@
         <div class="service-desc">Muebles de sala, TV, libreros y piezas únicas en melamina europea y maderas seleccionadas.</div>
         <div class="service-arrow" aria-hidden="true">→</div>
       </div>
-    </div>
-    <div class="service-card">
+    </a>
+    <a href="realizaciones/" class="service-card" aria-label="Espacios exclusivos">
       <img src="images/new-chambre-bois.jpg" alt="Recámara con mueble TV en madera natural y vista panorámica a la selva — Ka'ax Creación" loading="lazy" width="400" height="600">
       <div class="service-overlay">
         <div class="service-num">04</div>
@@ -615,7 +615,7 @@
         <div class="service-desc">Compartimentos ocultos, nichos secretos y acabados de alta joyería integrados en cualquier mueble.</div>
         <div class="service-arrow" aria-hidden="true">→</div>
       </div>
-    </div>
+    </a>
   </div>
 </section>
 
@@ -741,7 +741,7 @@
           <span style="color:#c9a84c;font-size:24px;font-weight:300;margin-left:16px">+</span>
         </summary>
         <p style="color:rgba(245,240,235,0.65);line-height:1.8;font-size:15px;margin-top:16px;margin-bottom:0">
-          Ka'ax Création trabaja a partir de <strong style="color:#c9a84c">300,000 MXN</strong> para una cocina integral completa. El presupuesto varía según los metros lineales, los materiales (madera maciza, MDF lacado, chapa), el número de módulos y los accesorios integrados. Proyectos de alta gama van de 500,000 a 1,500,000 MXN. Ka'ax Création no trabaja por debajo de ese umbral para garantizar la calidad artesanal europea.
+          Ka'ax Création trabaja a partir de <strong style="color:#c9a84c">300,000 MXN</strong> para una cocina integral completa. El presupuesto varía según los metros lineales, los materiales (melamina europea, granito, piedra tecnológica), el número de módulos y los accesorios integrados. Proyectos de alta gama van de 500,000 a 1,500,000 MXN. Ka'ax Création no trabaja por debajo de ese umbral para garantizar la calidad artesanal europea.
         </p>
       </details>
 
