@@ -92,13 +92,6 @@
   @keyframes ticker-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
   /* ═══ NAV ═══ */
-  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 24px 48px; display: flex; justify-content: space-between; align-items: center; background: linear-gradient(to bottom, rgba(13,13,13,.95) 0%, transparent 100%); }
-  .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 300; letter-spacing: 4px; text-transform: uppercase; color: var(--creme); text-decoration: none; }
-  .nav-logo span { color: var(--or); }
-  .nav-links { display: flex; gap: 40px; align-items: center; }
-  .nav-links a { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gris); text-decoration: none; transition: color .3s; }
-  .nav-links a:hover { color: var(--or); }
-  .nav-cta { background: var(--or); color: var(--noir) !important; padding: 10px 24px; font-weight: 500; }
 
   /* ═══ HERO ARTICLE ═══ */
   .article-hero {
@@ -474,8 +467,7 @@
   .footer-bottom { max-width: 1200px; margin: 48px auto 0; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.06); font-size: 11px; color: rgba(140,128,112,.5); letter-spacing: 1px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 
   @media(max-width: 768px) {
-    nav { padding: 20px 24px; }
-    .nav-links { display: none; }
+      .nav-links { display: none; }
     .article-hero { padding: 120px 24px 60px; }
     .article-container { padding: 48px 24px; }
     .highlight-box { padding: 24px; }
@@ -484,6 +476,58 @@
     footer { padding: 48px 24px 32px; }
   }
   @media(max-width:768px){.ticker-track{animation-duration:14s}}
+  /* ═══ NAV ═══ */
+  nav{position:fixed;top:0;width:100%;z-index:100;padding:20px 60px;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(to bottom,rgba(13,13,13,.95),transparent);transition:all .3s}
+  nav.scrolled{background:rgba(13,13,13,.97);backdrop-filter:blur(10px)}
+  .nav-logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:300;letter-spacing:4px;color:var(--creme);text-decoration:none}
+  .nav-logo span{color:var(--or)}
+  .nav-logo sub{font-size:10px;letter-spacing:2px;opacity:.5;font-family:'Inter',sans-serif;display:block;margin-top:3px;line-height:1}
+  .nav-links{display:flex;gap:36px;list-style:none}
+  .nav-links a{color:var(--creme);text-decoration:none;font-size:12px;letter-spacing:2px;text-transform:uppercase;opacity:.75;transition:opacity .3s}
+  .nav-links a:hover{opacity:1;color:var(--or)}
+  .nav-cta{background:transparent;border:1px solid var(--or);color:var(--or);padding:10px 24px;font-size:11px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:all .3s;font-family:'Inter',sans-serif;text-decoration:none;display:inline-block}
+  .nav-cta:hover{background:var(--or);color:var(--noir)}
+  /* ═══ HAMBURGER MOBILE ═══ */
+  .nav-hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;width:38px;height:38px;background:none;border:1px solid rgba(201,168,76,.3);cursor:pointer;padding:8px;flex-shrink:0}
+  .nav-hamburger span{display:block;width:100%;height:1px;background:var(--creme);transition:all .3s}
+  .nav-hamburger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .nav-hamburger.open span:nth-child(2){opacity:0}
+  .nav-hamburger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  .nav-mobile-menu{display:none;position:fixed;top:60px;left:0;right:0;background:rgba(13,13,13,.98);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,76,.2);padding:20px 24px;z-index:99;flex-direction:column;gap:4px}
+  .nav-mobile-menu.open{display:flex}
+  .nav-mobile-menu a{color:var(--creme);text-decoration:none;font-size:13px;letter-spacing:2px;text-transform:uppercase;opacity:.75;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.05);display:block}
+  .nav-mobile-menu a:last-child{border-bottom:none}
+  .nav-mobile-menu a:hover{opacity:1;color:var(--or)}
+  .nav-mobile-cta{margin-top:12px;padding:12px 24px;border:1px solid var(--or);color:var(--or);text-align:center;font-size:11px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;display:block}
+  /* ═══ LANG SELECT ═══ */
+  .lang-select-wrap{position:relative}
+  .lang-select-btn{display:flex;align-items:center;gap:8px;background:rgba(250,247,240,.06);border:1px solid rgba(201,168,76,.3);padding:8px 14px;cursor:pointer;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:1px;color:var(--creme);transition:all .3s;min-width:90px;justify-content:space-between}
+  .lang-select-btn:hover{border-color:var(--or);background:rgba(201,168,76,.08)}
+  .lang-select-btn .flag{font-size:16px}
+  .lang-select-btn .lang-code{text-transform:uppercase;letter-spacing:2px;font-size:11px;opacity:.85}
+  .lang-select-btn .chevron{font-size:9px;opacity:.5;transition:transform .2s;margin-left:4px}
+  .lang-select-btn.open .chevron{transform:rotate(180deg)}
+  .lang-dropdown{position:absolute;top:calc(100% + 6px);right:0;background:#111;border:1px solid rgba(201,168,76,.25);min-width:180px;display:none;z-index:200;box-shadow:0 8px 32px rgba(0,0,0,.5)}
+  .lang-dropdown.open{display:block}
+  .lang-dropdown-item{display:flex;align-items:center;gap:10px;padding:11px 16px;font-size:12px;letter-spacing:1px;color:var(--creme);cursor:pointer;transition:background .2s}
+  .lang-dropdown-item.active-lang{color:var(--or)!important;font-weight:600}
+  .lang-dropdown-item:hover{background:rgba(201,168,76,.1);color:var(--or)!important}
+  .lang-dropdown-item .flag{font-size:16px}
+  .lang-dropdown-item .name{opacity:.8}
+  @media(max-width:768px){
+    nav{padding:10px 14px;gap:6px;width:100%;max-width:100vw;overflow:visible}
+    .nav-logo{font-size:16px;letter-spacing:2px;white-space:nowrap;flex-shrink:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+    .nav-logo sub{display:none}
+    nav>div{flex-shrink:0;gap:8px}
+    .nav-links{display:none}
+    .nav-cta{display:none}
+    .nav-hamburger{display:flex}
+    .lang-select-btn{padding:6px 8px;min-width:auto}
+    .lang-select-btn .lang-code{display:none}
+    .lang-select-btn .flag{font-size:16px}
+    .lang-select-btn .chevron{font-size:8px;margin-left:2px}
+    .lang-dropdown{right:0;left:auto;min-width:160px}
+  }
 </style>
 
   <link rel="alternate" hreflang="x-default" href="https://kaaxcreacion.com/blog/cocinas-integrales-playa-del-carmen.html">
@@ -499,17 +543,52 @@
 
 <!-- Ticker -->
 <!-- Nav -->
-<nav>
-  <a href="/" class="nav-logo">Ka'<span>ax</span> Creación</a>
-  <div class="nav-links">
-    <a href="/#servicios">Servicios</a>
-    <a href="/#proceso">Proceso</a>
-    <a href="/blog/">Blog</a>
-    <a href="/#contacto" class="nav-cta">Presupuesto Gratuito</a>
+<nav id="navbar">
+  <a href="../" class="nav-logo" aria-label="Ka'ax Creación — página de inicio">KA'AX <span>CREACIÓN</span><sub>Cocinas &amp; Closets · Riviera Maya</sub></a>
+  <ul class="nav-links" role="list">
+    <li><a href="../cocinas-a-medida/">Cocinas</a></li>
+    <li><a href="../closets-y-vestidores/">Vestidores</a></li>
+    <li><a href="../espacios-de-discrecion/">Espacio Secreto</a></li>
+    <li><a href="../realizaciones/">Realizaciones</a></li>
+    <li><a href="../zona/">Zonas</a></li>
+    <li><a href="../nosotros/">Nuestro ADN</a></li>
+    <li><a href="../blog/">Blog</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:10px">
+    <button class="nav-hamburger" id="navHamburger" aria-label="Menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="lang-select-wrap">
+      <button class="lang-select-btn" onclick="this.nextElementSibling.classList.toggle('open');this.classList.toggle('open')" aria-label="Seleccionar idioma">
+        <span class="flag" aria-hidden="true">🇲🇽</span>
+        <span class="lang-code">ES</span>
+        <span class="chevron" aria-hidden="true">▼</span>
+      </button>
+      <div class="lang-dropdown">
+        <a href="../" class="lang-dropdown-item active-lang" style="text-decoration:none"><span class="flag" aria-hidden="true" style="display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.15);border-radius:1px;overflow:hidden;flex-shrink:0"><span style="display:inline-block;width:7px;height:14px;background:#006847"></span><span style="display:inline-block;width:7px;height:14px;background:#fff"></span><span style="display:inline-block;width:7px;height:14px;background:#CE1126"></span></span><span class="name">Español</span></a>
+        <div class="lang-dropdown-divider"></div>
+        <a href="../en/" class="lang-dropdown-item" style="text-decoration:none"><span class="flag" aria-hidden="true" style="display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.15);border-radius:1px;overflow:hidden;flex-shrink:0"><span style="display:inline-block;width:6px;height:14px;background:#3C3B6E;flex-shrink:0"></span><span style="display:inline-flex;flex-direction:column;width:15px;height:14px;flex-shrink:0"><span style="display:block;height:3.5px;background:#B22234"></span><span style="display:block;height:3.5px;background:#fff"></span><span style="display:block;height:3.5px;background:#B22234"></span><span style="display:block;height:3.5px;background:#fff"></span></span></span><span class="name">English</span></a>
+        <a href="../fr/" class="lang-dropdown-item" style="text-decoration:none"><span class="flag" aria-hidden="true" style="display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.15);border-radius:1px;overflow:hidden;flex-shrink:0"><span style="display:inline-block;width:7px;height:14px;background:#002395"></span><span style="display:inline-block;width:7px;height:14px;background:#fff"></span><span style="display:inline-block;width:7px;height:14px;background:#ED2939"></span></span><span class="name">Français</span></a>
+        <a href="../it/" class="lang-dropdown-item" style="text-decoration:none"><span class="flag" aria-hidden="true" style="display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.15);border-radius:1px;overflow:hidden;flex-shrink:0"><span style="display:inline-block;width:7px;height:14px;background:#009246"></span><span style="display:inline-block;width:7px;height:14px;background:#fff"></span><span style="display:inline-block;width:7px;height:14px;background:#CE2B37"></span></span><span class="name">Italiano</span></a>
+        <a href="../de/" class="lang-dropdown-item" style="text-decoration:none"><span class="flag" aria-hidden="true" style="display:inline-flex;flex-direction:column;width:21px;height:14px;border:1px solid rgba(255,255,255,.15);border-radius:1px;overflow:hidden;flex-shrink:0"><span style="display:block;width:21px;height:4px;background:#000"></span><span style="display:block;width:21px;height:4px;background:#D00"></span><span style="display:block;width:21px;height:4px;background:#FFCE00"></span></span><span class="name">Deutsch</span></a>
+        <a href="../ru/" class="lang-dropdown-item" style="text-decoration:none"><span class="flag" aria-hidden="true" style="display:inline-flex;flex-direction:column;width:21px;height:14px;border:1px solid rgba(255,255,255,.15);border-radius:1px;overflow:hidden;flex-shrink:0"><span style="display:block;width:21px;height:4px;background:#fff"></span><span style="display:block;width:21px;height:4px;background:#1C3578"></span><span style="display:block;width:21px;height:4px;background:#E4181C"></span></span><span class="name">Русский</span></a>
+        <a href="../pt/" class="lang-dropdown-item" style="text-decoration:none"><span class="flag" aria-hidden="true" style="display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.15);border-radius:1px;overflow:hidden;flex-shrink:0"><span style="display:inline-block;width:7px;height:14px;background:#006600"></span><span style="display:inline-block;width:7px;height:14px;background:#FF0000"></span><span style="display:inline-block;width:7px;height:14px;background:#FFD700"></span></span><span class="name">Português</span></a>
+      </div>
+    </div>
+    <a href="https://wa.me/529843121942?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20gratuito." target="_blank" rel="noopener" class="nav-cta">Presupuesto gratuito</a>
   </div>
 </nav>
-
-<!-- Breadcrumb -->
+<!-- ═══ MOBILE MENU ═══ -->
+<div class="nav-mobile-menu" id="navMobileMenu" role="navigation" aria-label="Menú móvil">
+  <a href="../cocinas-a-medida/">Cocinas</a>
+  <a href="../closets-y-vestidores/">Vestidores</a>
+  <a href="../espacios-de-discrecion/">Espacio Secreto</a>
+  <a href="../realizaciones/">Realizaciones</a>
+  <a href="../zona/">Zonas</a>
+  <a href="../nosotros/">Nuestro ADN</a>
+  <a href="../blog/">Blog</a>
+  <a href="https://wa.me/529843121942?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20gratuito." target="_blank" rel="noopener" class="nav-mobile-cta">Presupuesto gratuito</a>
+</div>
 <div class="breadcrumb">
   <a href="/">Inicio</a>
   <span>›</span>
@@ -803,5 +882,46 @@
   </div>
 </footer>
 
+<script>
+  // NAV SCROLL
+  window.addEventListener('scroll', function(){
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+  });
+  // HAMBURGER
+  (function(){
+    var btn = document.getElementById('navHamburger');
+    var menu = document.getElementById('navMobileMenu');
+    if(!btn || !menu) return;
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = menu.classList.toggle('open');
+      btn.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open);
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        menu.classList.remove('open');
+        btn.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    });
+    document.addEventListener('click', function(e){
+      if(!menu.contains(e.target) && e.target !== btn){
+        menu.classList.remove('open');
+        btn.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  })();
+  // LANG DROPDOWN CLOSE ON OUTSIDE CLICK
+  document.addEventListener('click', function(e){
+    document.querySelectorAll('.lang-select-btn.open').forEach(function(b){
+      if(!b.parentElement.contains(e.target)){
+        b.classList.remove('open');
+        b.nextElementSibling.classList.remove('open');
+      }
+    });
+  });
+</script>
 </body>
 </html>
