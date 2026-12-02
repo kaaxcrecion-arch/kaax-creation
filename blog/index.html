@@ -392,6 +392,43 @@
     footer { padding: 48px 24px 32px; }
   }
   @media(max-width:768px){.ticker-track{animation-duration:14s}}
+
+  /* ═══ PAGINATION ═══ */
+  .pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+  }
+  .page-btn {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: 1px solid rgba(140,128,112,.3);
+    color: var(--gris);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all .25s;
+  }
+  .page-btn:hover { border-color: var(--or); color: var(--or); }
+  .page-btn.active { background: var(--or); border-color: var(--or); color: var(--noir); font-weight: 500; }
+  .page-btn:disabled { opacity: .25; cursor: default; border-color: rgba(140,128,112,.15); }
+  .page-btn:disabled:hover { color: var(--gris); border-color: rgba(140,128,112,.15); }
+  .page-arrow { font-size: 16px; }
+  .page-info {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gris);
+    padding: 0 16px;
+  }
 </style>
 
   <link rel="alternate" hreflang="x-default" href="https://kaaxcreacion.com/blog/">
@@ -717,6 +754,10 @@
     </a>
 
   </div><!-- /.posts-grid -->
+
+  <!-- Pagination -->
+  <div class="pagination" id="pagination"></div>
+
 </div><!-- /.blog-section -->
 
 <!-- Newsletter -->
@@ -758,5 +799,107 @@
   </div>
 </footer>
 
+<script>
+// ═══ BLOG PAGINATION ═══
+(function() {
+  const POSTS_PER_PAGE = 6;
+  const grid = document.querySelector('.posts-grid');
+  const paginationEl = document.getElementById('pagination');
+  if (!grid || !paginationEl) return;
+
+  const cards = Array.from(grid.querySelectorAll('.post-card'));
+  const totalPages = Math.ceil(cards.length / POSTS_PER_PAGE);
+  let currentPage = 1;
+
+  // Lire page depuis URL (#page-2)
+  const hash = window.location.hash;
+  if (hash && hash.startsWith('#page-')) {
+    const p = parseInt(hash.replace('#page-', ''), 10);
+    if (p >= 1 && p <= totalPages) currentPage = p;
+  }
+
+  function showPage(page) {
+    currentPage = page;
+    // Afficher/masquer les cartes
+    cards.forEach(function(card, i) {
+      const start = (page - 1) * POSTS_PER_PAGE;
+      const end = start + POSTS_PER_PAGE;
+      card.style.display = (i >= start && i < end) ? 'flex' : 'none';
+    });
+    // Mettre à jour la pagination
+    renderPagination();
+    // Mettre à jour l'URL
+    if (page === 1) {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    } else {
+      history.replaceState(null, '', '#page-' + page);
+    }
+    // Scroll vers la grille
+    if (page !== 1 || currentPage !== 1) {
+      grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  function renderPagination() {
+    if (totalPages <= 1) { paginationEl.innerHTML = ''; return; }
+
+    let html = '';
+
+    // Bouton Précédent
+    html += '<button class="page-btn" id="page-prev" aria-label="Página anterior" ' + (currentPage === 1 ? 'disabled' : '') + '>';
+    html += '<span class="page-arrow">←</span></button>';
+
+    // Numéros de page
+    for (let p = 1; p <= totalPages; p++) {
+      html += '<button class="page-btn' + (p === currentPage ? ' active' : '') + '" data-page="' + p + '" aria-label="Página ' + p + '">' + p + '</button>';
+    }
+
+    // Info centrale
+    html += '<span class="page-info">Pág. ' + currentPage + ' / ' + totalPages + '</span>';
+
+    // Bouton Suivant
+    html += '<button class="page-btn" id="page-next" aria-label="Página siguiente" ' + (currentPage === totalPages ? 'disabled' : '') + '>';
+    html += '<span class="page-arrow">→</span></button>';
+
+    paginationEl.innerHTML = html;
+
+    // Events
+    document.getElementById('page-prev').addEventListener('click', function() {
+      if (currentPage > 1) showPage(currentPage - 1);
+    });
+    document.getElementById('page-next').addEventListener('click', function() {
+      if (currentPage < totalPages) showPage(currentPage + 1);
+    });
+    paginationEl.querySelectorAll('[data-page]').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        showPage(parseInt(this.dataset.page, 10));
+      });
+    });
+  }
+
+  // Initialiser
+  showPage(currentPage);
+})();
+
+// ═══ NAV SCROLL ═══
+window.addEventListener('scroll', function() {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// ═══ HAMBURGER ═══
+document.getElementById('navHamburger').addEventListener('click', function() {
+  this.classList.toggle('open');
+  this.setAttribute('aria-expanded', this.classList.contains('open'));
+  document.getElementById('navMobileMenu').classList.toggle('open');
+});
+
+// ═══ LANG DROPDOWN CLOSE ON OUTSIDE CLICK ═══
+document.addEventListener('click', function(e) {
+  if (!e.target.closest('.lang-select-wrap')) {
+    document.querySelectorAll('.lang-dropdown').forEach(function(d) { d.classList.remove('open'); });
+    document.querySelectorAll('.lang-select-btn').forEach(function(b) { b.classList.remove('open'); });
+  }
+});
+</script>
 </body>
 </html>
