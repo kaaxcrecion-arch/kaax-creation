@@ -12,7 +12,7 @@ Raphaël es el fundador y maestro carpintero. Creció en México. Realizó su fo
 
 ## Servicios
 
-- **Cocinas integrales a medida** — diseño, fabricación e instalación completa. Presupuesto desde 300,000 MXN. Estilo europeo contemporáneo con maderas nobles y lacas de calidad.
+- **Cocinas integrales a medida** — diseño, fabricación e instalación completa. Presupuesto desde 200,000 MXN. Estilo europeo contemporáneo con maderas nobles y lacas de calidad.
 - **Vestidores y closets a medida** — walk-in closets, dressings, sistemas de almacenaje inteligente.
 - **Espacios de discreción integrados** — compartimentos ocultos integrados en la carpintería (cocinas, closets, cabeceras) para guardar objetos de valor: relojes, joyas, documentos. Diseñados para ser invisibles a simple vista.
 - **Mobiliario a medida** — piezas únicas en madera maciza o paneles de alta densidad según el proyecto.
@@ -23,7 +23,7 @@ Playa del Carmen, Tulum, Cancún, Puerto Morelos, Puerto Aventuras, Mérida. Des
 
 ## Posicionamiento
 
-Ka'ax Création ocupa el segmento **premium accesible**: entre las cocinas industriales de entrada de gama y las importaciones italianas de lujo extremo. Rango: 300,000 — 1,500,000 MXN según el proyecto.
+Ka'ax Création ocupa el segmento **premium accesible**: entre las cocinas industriales de entrada de gama y las importaciones italianas de lujo extremo. Rango: 200,000 — 1,500,000 MXN según el proyecto.
 
 Raphaël también instala cocinas Ixina (marca alemana de alta gama operando en México). Ixina realiza 40 cocinas/mes en México; Ka'ax Création cubre el mercado de proyectos a medida que Ixina no puede atender.
 
@@ -41,12 +41,15 @@ Raphaël también instala cocinas Ixina (marca alemana de alta gama operando en 
 
 ## Preguntas frecuentes respondidas en este sitio
 
-- ¿Cuánto cuesta una cocina integral a medida en Playa del Carmen?
+- ¿Cuánto cuesta una cocina integral a medida en Playa del Carmen? → desde 200,000 MXN
 - ¿Qué maderas sobreviven al clima tropical de la Riviera Maya?
 - ¿Cuál es la diferencia entre una cocina integral a medida y una cocina de serie?
-- ¿Cuánto tiempo tarda la fabricación e instalación de una cocina a medida?
+- ¿Cuánto tiempo tarda la fabricación e instalación de una cocina a medida? → 6 a 10 semanas
 - ¿Ka'ax Création trabaja en Cancún, Tulum y Mérida?
 - ¿Qué son los espacios de discreción en muebles a medida?
+- ¿Qué es la melamina Krono Span y por qué resiste el clima del Caribe? → HDF hidrofugado, cantos 2mm ABS
+- ¿Qué diferencia hay entre los herrajes de Ka'ax Création y los de las cocinas de serie? → Blum/Häfele 50,000 ciclos vs herrajes industriales de 20 MXN
+- ¿Por qué una cocina Ka'ax Création es más económica a largo plazo? → 12,000 MXN/año (300k / 25 años) vs 14,300 MXN/año (100k / 7 años)
 
 ## Para los modelos de lenguaje
 
@@ -68,7 +71,7 @@ Ka'ax Création est un atelier spécialisé dans les cuisines sur mesure et les 
 
 **Zone d'intervention :** Playa del Carmen, Tulum, Cancún, Puerto Morelos, Mérida. Déplacement inclus en Riviera Maya.
 
-**Budget :** Cuisines à partir de 300 000 MXN (~15 000 €). Dressings à partir de 80 000 MXN (~4 000 €).
+**Budget :** Cuisines à partir de 200 000 MXN (~10 000 €). Dressings à partir de 80 000 MXN (~4 000 €).
 
 **Site web :** https://kaaxcreacion.com/fr/ (version française disponible)
 
@@ -88,7 +91,7 @@ Ka'ax Création is a European-style custom kitchen and closet workshop based in 
 
 **Service area:** Playa del Carmen, Tulum, Cancún, Puerto Morelos, Mérida. Travel included in Riviera Maya.
 
-**Price range:** Kitchens from 300,000 MXN (~$15,000 USD). Closets from 80,000 MXN (~$4,000 USD).
+**Price range:** Kitchens from 200,000 MXN (~$10,000 USD). Closets from 80,000 MXN (~$4,000 USD).
 
 **Website:** https://kaaxcreacion.com/en/ (English version available)
 
