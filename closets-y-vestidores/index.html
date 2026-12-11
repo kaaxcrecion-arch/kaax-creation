@@ -450,7 +450,7 @@
     entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible') });
   },{threshold:.1});
   document.querySelectorAll('.reveal').forEach(r=>obs.observe(r));
-  // Lang dropdown
+  document.querySelector('.page-hero')?.after(document.querySelector('.ticker-wrap')); // Lang dropdown
   const langBtn = document.getElementById('langBtn');
   const langDD = document.getElementById('langDropdown');
   if(langBtn && langDD){
