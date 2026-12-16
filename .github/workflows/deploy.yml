@@ -10,6 +10,38 @@ jobs:
     name: Deploy
     steps:
       - uses: actions/checkout@v4
+      - name: Apply Ka’ax commercial contact across published assets
+        run: |
+          python - <<'PY'
+          import pathlib
+          import re
+          import subprocess
+
+          replacements = {
+              b'5219843121942': b'5219841361214',  # preserve existing WhatsApp routes
+              b'529843121942': b'529841361214',
+              b'+52 984 312 19 42': b'+52 984 136 12 14',
+              b'+52 984 312 1942': b'+52 984 136 12 14',
+              b'+52-984-312-1942': b'+529841361214',
+          }
+          old = re.compile(rb'(?<![0-9])(?:\+?52[ .-]?1?[ .-]?)?984[ .-]*312[ .-]*19[ .-]*42(?![0-9])')
+          changed = 0
+          for name in subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0'):
+              path = pathlib.Path(name)
+              if path.suffix not in {'.html', '.py', '.txt', '.json', '.js', '.xml', '.css', '.md'}:
+                  continue
+              before = body = path.read_bytes()
+              for previous, new in replacements.items():
+                  body = body.replace(previous, new)
+              for number in (b'+5219841361214', b'5219841361214', b'529841361214'):
+                  body = body.replace(b'tel:' + number, b'tel:+529841361214')
+              if old.search(body):
+                  raise SystemExit(f'Old Ka’ax contact in {name}')
+              if before != body:
+                  path.write_bytes(body)
+                  changed += 1
+          print(f'Ka’ax contact applied to {changed} tracked files')
+          PY
       - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v3
         with:
