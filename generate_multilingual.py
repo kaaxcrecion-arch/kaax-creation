@@ -363,14 +363,14 @@ def content_cocinas(lang, root_prefix):
     if lang == "fr":
         return f"""
 <div class="page-hero reveal">
-  <p class="page-eyebrow">Cuisines sur mesure — Ka'ax Création</p>
+  <p class="page-eyebrow">Cuisines sur mesure — Ka'ax Creación</p>
   <h1>Cuisines intégrales<br><em>sur mesure</em></h1>
-  <p class="lead">Chaque cuisine Ka'ax Création est unique. Conçue dans notre atelier de Playa del Carmen avec un savoir-faire européen transmis par les Compagnons du Tour de France — pour votre villa, votre condominium ou votre résidence en Riviera Maya.</p>
+  <p class="lead">Chaque cuisine Ka'ax Creación est unique. Conçue dans notre atelier de Playa del Carmen avec un savoir-faire européen transmis par les Compagnons du Tour de France — pour votre villa, votre condominium ou votre résidence en Riviera Maya.</p>
 </div>
 <div class="content-section reveal">
   <div class="gold-divider"></div>
   <h2>Cuisines artisanales<br><em>au niveau européen</em></h2>
-  <p style="font-size:15px;line-height:1.9;opacity:.75;max-width:720px;margin-bottom:40px">Ka'ax Création fabrique chaque cuisine à la main dans notre atelier de Playa del Carmen. Façades en MDF laqué mat, panneaux antihumidité, plans de travail en quartz ou granit, ferrures Blum — le même niveau d'exigence qu'en Europe, adapté au climat tropical.</p>
+  <p style="font-size:15px;line-height:1.9;opacity:.75;max-width:720px;margin-bottom:40px">Ka'ax Creación fabrique chaque cuisine à la main dans notre atelier de Playa del Carmen. Façades en MDF laqué mat, panneaux antihumidité, plans de travail en quartz ou granit, ferrures Blum — le même niveau d'exigence qu'en Europe, adapté au climat tropical.</p>
   <div class="content-grid-3">
     <div class="feature-card"><div class="feature-icon">🏗️</div><h3>Fabrication 100% locale</h3><p>Fabriqué dans notre atelier de Playa del Carmen. Zéro intermédiaire, délais maîtrisés, suivi personnalisé de A à Z.</p></div>
     <div class="feature-card"><div class="feature-icon">🇫🇷</div><h3>Savoir-faire des Compagnons</h3><p>Notre maître menuisier est Major de promotion 2023 des Compagnons du Tour de France — la plus haute distinction artisanale française.</p></div>
@@ -633,7 +633,7 @@ def content_closets(lang, root_prefix):
     eyebrow, h1, h2 = titles[lang]
 
     paragraphs = {
-        "fr": "Ka'ax Création conçoit et fabrique des dressings et armoires entièrement sur mesure. Walk-in closets spacieux, armoires encastrées optimisées, dressing avec îlot central — chaque solution est pensée pour s'intégrer parfaitement à votre espace et à vos habitudes.",
+        "fr": "Ka'ax Creación conçoit et fabrique des dressings et armoires entièrement sur mesure. Walk-in closets spacieux, armoires encastrées optimisées, dressing avec îlot central — chaque solution est pensée pour s'intégrer parfaitement à votre espace et à vos habitudes.",
         "en": "Ka'ax Creación designs and builds fully custom closets. Spacious walk-in closets, optimized built-in closets, dressing rooms with central island — every solution is designed to fit perfectly in your space and your lifestyle.",
         "it": "Ka'ax Creación progetta e realizza cabine armadio e armadi completamente su misura. Walk-in closet spaziosi, armadi a muro ottimizzati, cabine armadio con isola centrale — ogni soluzione è pensata per integrarsi perfettamente nel vostro spazio e nelle vostre abitudini.",
         "de": "Ka'ax Creación entwirft und fertigt vollständig maßgeschneiderte Ankleideräume und Schränke. Geräumige Walk-in-Ankleideräume, optimierte Einbauschränke, Ankleidezimmer mit Mittelinsel — jede Lösung ist perfekt auf Ihren Raum und Ihre Gewohnheiten abgestimmt.",
@@ -727,9 +727,9 @@ def content_realizaciones(lang, root_prefix):
     wa = wa_url_lang(lang)
     t = {
         "fr": {
-            "eyebrow": "Portfolio — Ka'ax Création",
+            "eyebrow": "Portfolio — Ka'ax Creación",
             "h1": "Nos<br><em>Réalisations</em>",
-            "lead": "Chaque projet Ka'ax Création est unique. Cuisines intégrales haut de gamme, dressings de luxe, compartiments cachés — découvrez nos réalisations dans les villas, condominiums et résidences de la Riviera Maya.",
+            "lead": "Chaque projet Ka'ax Creación est unique. Cuisines intégrales haut de gamme, dressings de luxe, compartiments cachés — découvrez nos réalisations dans les villas, condominiums et résidences de la Riviera Maya.",
             "h2": "Types de projets<br><em>réalisés</em>",
             "cards": [
                 ("🏖️", "Villas de luxe — Riviera Maya", "Cuisines haut de gamme avec îlot central, walk-in closets et mobilier extérieur en bois traité. Projets à Playa del Carmen, Tulum et Cancún."),
@@ -864,16 +864,16 @@ def content_metodo(lang, root_prefix):
     wa = wa_url_lang(lang)
     t = {
         "fr": {
-            "eyebrow": "Notre savoir-faire — Ka'ax Création",
+            "eyebrow": "Notre savoir-faire — Ka'ax Creación",
             "h1": "Notre<br><em>Méthode</em>",
-            "lead": "Ka'ax Création est née de la rencontre entre l'excellence artisanale française et la passion pour le bois mexicain. Notre méthode repose sur la transmission du geste, la rigueur des finitions et le respect du client.",
+            "lead": "Ka'ax Creación est née de la rencontre entre l'excellence artisanale française et la passion pour le bois mexicain. Notre méthode repose sur la transmission du geste, la rigueur des finitions et le respect du client.",
             "steps": [
                 ("01", "Écoute &amp; conseil", "Chaque projet commence par une écoute attentive. Nous analysons vos besoins, votre espace et votre budget pour vous proposer la solution la plus adaptée."),
                 ("02", "Conception sur mesure", "Nos plans 3D vous permettent de visualiser votre future cuisine ou dressing avant la fabrication. Chaque détail est validé avec vous."),
                 ("03", "Fabrication artisanale", "Dans notre atelier de Playa del Carmen, chaque pièce est taillée, assemblée et finalisée à la main. Nous utilisons des machines de précision et les gestes appris des Compagnons."),
-                ("04", "Pose &amp; garantie", "Notre équipe installe votre mobilier avec le même soin qu'en atelier. Garantie de 3 ans sur toute la menuiserie Ka'ax Création."),
+                ("04", "Pose &amp; garantie", "Notre équipe installe votre mobilier avec le même soin qu'en atelier. Garantie de 3 ans sur toute la menuiserie Ka'ax Creación."),
             ],
-            "adn_title": "L'ADN<br><em>Ka'ax Création</em>",
+            "adn_title": "L'ADN<br><em>Ka'ax Creación</em>",
             "adn_items": [
                 ("🎓", "Compagnons du Tour de France", "Major de promotion 2023. La plus haute distinction artisanale française, transmise de maître à compagnon depuis des siècles."),
                 ("🌿", "Ka'ax — «forêt» en maya", "Notre nom est un hommage aux forêts mayas et aux bois locaux qui inspirent notre travail. Enracinés ici, formés en Europe."),
@@ -1029,9 +1029,9 @@ def content_nosotros(lang, root_prefix):
     wa = wa_url_lang(lang)
     t = {
         "fr": {
-            "eyebrow": "Notre histoire — Ka'ax Création",
+            "eyebrow": "Notre histoire — Ka'ax Creación",
             "h1": "Notre<br><em>ADN</em>",
-            "lead": "Ka'ax Création conçoit et fabrique cuisines et dressings de style européen au cœur de la Riviera Maya. L'excellence artisanale des Compagnons du Tour de France, au service des plus belles résidences de la région.",
+            "lead": "Ka'ax Creación conçoit et fabrique cuisines et dressings de style européen au cœur de la Riviera Maya. L'excellence artisanale des Compagnons du Tour de France, au service des plus belles résidences de la région.",
             "story_h": "Deux fondateurs,<br><em>une vision commune</em>",
             "story_p": "Stéphane, expert en marketing digital et stratégie commerciale, et Raphaël, Major de promotion 2023 des Compagnons du Tour de France, ont uni leurs compétences pour créer Ka'ax Creación. L'un maîtrise les marchés internationaux et la clientèle d'exception, l'autre perpétue une tradition artisanale vieille de plusieurs siècles. Ensemble, ils ont fondé l'atelier de menuiserie d'exception de la Riviera Maya.",
             "vals": [
@@ -1155,7 +1155,7 @@ def content_contacto(lang, root_prefix):
     wa = wa_url_lang(lang)
     t = {
         "fr": {
-            "eyebrow": "Contact — Ka'ax Création",
+            "eyebrow": "Contact — Ka'ax Creación",
             "h1": "Demande de<br><em>devis gratuit</em>",
             "lead": "Chaque projet commence par une conversation. Décrivez votre projet, et nous vous répondrons dans les 24 heures avec un premier avis et les prochaines étapes.",
             "wa_h": "Contact direct<br><em>WhatsApp</em>",
@@ -1313,13 +1313,13 @@ def content_zona_index(lang, root_prefix):
     wa = wa_url_lang(lang)
     t = {
         "fr": {
-            "eyebrow": "Couverture — Ka'ax Création",
+            "eyebrow": "Couverture — Ka'ax Creación",
             "h1": "Zones<br><em>d'intervention</em>",
-            "lead": "Ka'ax Création est basé à Playa del Carmen et couvre toute la Riviera Maya, les îles, et accepte des projets sélectifs dans la Péninsule du Yucatán. Déplacement et installation inclus.",
+            "lead": "Ka'ax Creación est basé à Playa del Carmen et couvre toute la Riviera Maya, les îles, et accepte des projets sélectifs dans la Péninsule du Yucatán. Déplacement et installation inclus.",
             "rm_h": "Riviera Maya &amp;<br><em>Îles</em>",
             "rm_p": "Notre zone principale d'intervention. Nous fabriquons et installons cuisines, dressings et meubles sur mesure sur toute la côte caribéenne de Quintana Roo.",
             "yuc_h": "Yucatán &amp; Campeche —<br><em>Projets sélectifs</em>",
-            "yuc_p": "Pour des projets de grande envergure ou de luxe exclusif, Ka'ax Création accepte des commandes dans la Péninsule du Yucatán et Campeche.",
+            "yuc_p": "Pour des projets de grande envergure ou de luxe exclusif, Ka'ax Creación accepte des commandes dans la Péninsule du Yucatán et Campeche.",
             "cta_h2": "Dans quelle zone<br><em>êtes-vous ?</em>",
             "cta_p": "Contactez-nous pour vérifier la disponibilité dans votre zone",
             "cta_btn": "💬 Vérifier la disponibilité",
@@ -1464,9 +1464,9 @@ def content_zona_index(lang, root_prefix):
 
 ZONE_INTRO_LANG = {
     "fr": {
-        "eyebrow_tpl": "Ka'ax Création — {region}",
-        "lead_tpl": "Ka'ax Création fabrique et installe des cuisines intégrales, dressings et meubles sur mesure à {name}. Notre atelier est à Playa del Carmen — même niveau d'exigence, même savoir-faire des Compagnons du Tour de France.",
-        "h2_why": "Pourquoi Ka'ax Création<br><em>à {name_short} ?</em>",
+        "eyebrow_tpl": "Ka'ax Creación — {region}",
+        "lead_tpl": "Ka'ax Creación fabrique et installe des cuisines intégrales, dressings et meubles sur mesure à {name}. Notre atelier est à Playa del Carmen — même niveau d'exigence, même savoir-faire des Compagnons du Tour de France.",
+        "h2_why": "Pourquoi Ka'ax Creación<br><em>à {name_short} ?</em>",
         "features_tpl": [
             ("🏗️", "Fabrication locale", "Fabriqué dans notre atelier de Playa del Carmen. Zéro intermédiaire, délais maîtrisés, suivi personnalisé."),
             ("🇫🇷", "Savoir-faire des Compagnons", "Major de promotion 2023 des Compagnons du Tour de France — la plus haute distinction artisanale française."),
@@ -1628,7 +1628,7 @@ def content_zone(lang, slug, data, root_prefix):
 SERVICE_META = {
     "cocinas-a-medida": {
         "fr": {
-            "title": "Cuisines sur Mesure en Riviera Maya | Ka'ax Création",
+            "title": "Cuisines sur Mesure en Riviera Maya | Ka'ax Creación",
             "desc": "Cuisines intégrales sur mesure fabriquées à Playa del Carmen. Savoir-faire des Compagnons du Tour de France. Devis gratuit · Déplacement inclus.",
             "h1_crumb": "Cuisines",
         },
@@ -1660,7 +1660,7 @@ SERVICE_META = {
     },
     "closets-y-vestidores": {
         "fr": {
-            "title": "Dressings &amp; Armoires sur Mesure — Riviera Maya | Ka'ax Création",
+            "title": "Dressings &amp; Armoires sur Mesure — Riviera Maya | Ka'ax Creación",
             "desc": "Walk-in closets et dressings sur mesure en Riviera Maya. Fabriqués à Playa del Carmen par des artisans formés en France. Devis gratuit.",
             "h1_crumb": "Dressings",
         },
@@ -1692,8 +1692,8 @@ SERVICE_META = {
     },
     "realizaciones": {
         "fr": {
-            "title": "Réalisations — Portfolio Cuisines et Dressings | Ka'ax Création",
-            "desc": "Portfolio de cuisines intégrales, dressings et meubles sur mesure réalisés par Ka'ax Création en Riviera Maya. Villas de luxe, condominiums et résidences premium.",
+            "title": "Réalisations — Portfolio Cuisines et Dressings | Ka'ax Creación",
+            "desc": "Portfolio de cuisines intégrales, dressings et meubles sur mesure réalisés par Ka'ax Creación en Riviera Maya. Villas de luxe, condominiums et résidences premium.",
             "h1_crumb": "Réalisations",
         },
         "en": {
@@ -1724,8 +1724,8 @@ SERVICE_META = {
     },
     "metodo": {
         "fr": {
-            "title": "Notre Méthode Artisanale | Ka'ax Création — Riviera Maya",
-            "desc": "La méthode Ka'ax Création : savoir-faire des Compagnons du Tour de France, matériaux européens sélectionnés, 4 étapes de la conception à la pose en Riviera Maya.",
+            "title": "Notre Méthode Artisanale | Ka'ax Creación — Riviera Maya",
+            "desc": "La méthode Ka'ax Creación : savoir-faire des Compagnons du Tour de France, matériaux européens sélectionnés, 4 étapes de la conception à la pose en Riviera Maya.",
             "h1_crumb": "Méthode",
         },
         "en": {
@@ -1756,8 +1756,8 @@ SERVICE_META = {
     },
     "nosotros": {
         "fr": {
-            "title": "Notre Histoire — Ka'ax Création | Cuisines & Dressings Riviera Maya",
-            "desc": "Ka'ax Création : spécialiste cuisines et dressings de style européen à Playa del Carmen. Savoir-faire des Compagnons du Tour de France — devis gratuit.",
+            "title": "Notre Histoire — Ka'ax Creación | Cuisines & Dressings Riviera Maya",
+            "desc": "Ka'ax Creación : spécialiste cuisines et dressings de style européen à Playa del Carmen. Savoir-faire des Compagnons du Tour de France — devis gratuit.",
             "h1_crumb": "À propos",
         },
         "en": {
@@ -1788,7 +1788,7 @@ SERVICE_META = {
     },
     "contacto": {
         "fr": {
-            "title": "Devis Gratuit — Contact | Ka'ax Création Riviera Maya",
+            "title": "Devis Gratuit — Contact | Ka'ax Creación Riviera Maya",
             "desc": "Demandez votre devis gratuit pour cuisines ou dressings sur mesure en Riviera Maya. Réponse sous 24h · Visite technique offerte · Déplacement inclus.",
             "h1_crumb": "Contact",
         },
@@ -1820,8 +1820,8 @@ SERVICE_META = {
     },
     "zona": {
         "fr": {
-            "title": "Zones d'Intervention — Riviera Maya et Yucatán | Ka'ax Création",
-            "desc": "Ka'ax Création couvre la Riviera Maya : Cancún, Playa del Carmen, Tulum, Puerto Morelos, Isla Mujeres, Cozumel, et projets sélectifs à Mérida, Holbox et Campeche.",
+            "title": "Zones d'Intervention — Riviera Maya et Yucatán | Ka'ax Creación",
+            "desc": "Ka'ax Creación couvre la Riviera Maya : Cancún, Playa del Carmen, Tulum, Puerto Morelos, Isla Mujeres, Cozumel, et projets sélectifs à Mérida, Holbox et Campeche.",
             "h1_crumb": "Zones",
         },
         "en": {
@@ -1932,7 +1932,7 @@ def generate_zone_page(base, zone_slug, data, lang):
 
     # Title & desc
     zone_title_map = {
-        "fr": f"Cuisines &amp; Dressings sur Mesure à {name} | Ka'ax Création",
+        "fr": f"Cuisines &amp; Dressings sur Mesure à {name} | Ka'ax Creación",
         "en": f"Custom Kitchens &amp; Closets in {name} | Ka'ax Creación",
         "it": f"Cucine &amp; Cabine Armadio su Misura a {name} | Ka'ax Creación",
         "de": f"Maßküchen &amp; Ankleideräume in {name} | Ka'ax Creación",
