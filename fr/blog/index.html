@@ -628,8 +628,10 @@
 <div class="newsletter-band">
   <h2>Inspiración mensual en tu bandeja</h2>
   <p>Proyectos, tendencias y consejos exclusivos de nuestros artesanos europeos. Sin spam, solo carpintería de lujo.</p>
-  <form class="newsletter-form" onsubmit="return false;">
-    <input type="email" placeholder="tu@email.com">
+  <form class="newsletter-form" action="https://formspree.io/f/mzerqzzb" method="POST">
+    <input type="email" name="email" required placeholder="tu@email.com">
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="_subject" value="Nueva suscripción blog - Ka'ax Creación (fr)">
     <button type="submit">Suscribirse</button>
   </form>
 </div>
