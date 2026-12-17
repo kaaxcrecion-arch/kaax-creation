@@ -9,7 +9,7 @@ import os
 
 # ═══ CONFIG ═══
 DOMAIN = "https://kaaxcreacion.com"
-WA = "529843121942"
+WA = "529841361214"
 WA_MSG = "Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20gratuito."
 WA_URL = f"https://wa.me/{WA}?text={WA_MSG}"
 
@@ -306,7 +306,7 @@ def footer_html(root_prefix):
     <li><a href="/blog/tendencias-2026-cocinas-lujo-riviera-maya.html">Tendencias 2026</a></li>
   </ul></div>
   <div class="footer-col"><h4>Contacto</h4><ul>
-    <li><a href="{WA_URL}" target="_blank" rel="noopener">💬 +52 984 312 19 42</a></li>
+    <li><a href="{WA_URL}" target="_blank" rel="noopener">💬 +52 984 136 12 14</a></li>
     <li><a href="/contacto/">Presupuesto gratuito</a></li>
     <li>Instagram @kaaxcreation</li>
     <li>YouTube Ka'ax Creación</li>
@@ -433,7 +433,7 @@ def page_cocinas():
     "@id": "https://kaaxcreacion.com/#business",
     "name": "Ka'ax Creación",
     "url": "https://kaaxcreacion.com",
-    "telephone": "+529843121942",
+    "telephone": "+529841361214",
     "address": {"@type": "PostalAddress","addressLocality": "Playa del Carmen","addressRegion": "Quintana Roo","addressCountry": "MX"}
   },
   "areaServed": {"@type": "GeoCircle","geoMidpoint": {"@type": "GeoCoordinates","latitude": 20.6296,"longitude": -87.0739},"geoRadius": "250000"},
@@ -449,7 +449,7 @@ def page_cocinas():
   <h1>Cocinas Integrales<br><em>a Medida</em></h1>
   <p class="lead">Diseñamos y fabricamos cocinas integrales únicas, adaptadas a su espacio y estilo de vida. Melamina europea de alta resistencia, aluminio anodizado y acabados premium — todo fabricado en nuestro taller de Playa del Carmen.</p>
   <div style="display:flex;gap:16px;flex-wrap:wrap">
-    <a href="https://wa.me/529843121942?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20para%20cocina." class="btn-wa" target="_blank" rel="noopener">💬 Presupuesto gratuito</a>
+    <a href="https://wa.me/529841361214?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20para%20cocina." class="btn-wa" target="_blank" rel="noopener">💬 Presupuesto gratuito</a>
     <a href="../realizaciones/" class="btn-secondary">Ver nuestras realizaciones</a>
   </div>
 </div>
@@ -556,7 +556,7 @@ def page_cocinas():
     <h2>¿Listo para su cocina<br><em>de ensueño</em>?</h2>
     <p>Presupuesto gratuito · Desplazamiento incluido · Sin compromiso</p>
     <div class="cta-buttons">
-      <a href="https://wa.me/529843121942?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20para%20cocina." class="btn-wa" target="_blank" rel="noopener">💬 Contactar por WhatsApp</a>
+      <a href="https://wa.me/529841361214?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20para%20cocina." class="btn-wa" target="_blank" rel="noopener">💬 Contactar por WhatsApp</a>
       <a href="../contacto/" class="btn-secondary">Formulario de contacto</a>
     </div>
   </div>
@@ -582,7 +582,7 @@ def page_closets():
   "@id": "https://kaaxcreacion.com/closets-y-vestidores/#service",
   "name": "Closets y vestidores a medida en la Riviera Maya",
   "description": "Diseño y fabricación de vestidores, closets y armarios a medida. Acabados europeos de lujo para residencias en Playa del Carmen, Cancún y Tulum.",
-  "provider": {"@type": "HomeAndConstructionBusiness","@id": "https://kaaxcreacion.com/#business","name": "Ka'ax Creación","url": "https://kaaxcreacion.com","telephone": "+529843121942"},
+  "provider": {"@type": "HomeAndConstructionBusiness","@id": "https://kaaxcreacion.com/#business","name": "Ka'ax Creación","url": "https://kaaxcreacion.com","telephone": "+529841361214"},
   "areaServed": "Riviera Maya, Yucatán",
   "url": "https://kaaxcreacion.com/closets-y-vestidores/"
 }"""
@@ -595,7 +595,7 @@ def page_closets():
   <h1>Closets &amp; Vestidores<br><em>a Medida</em></h1>
   <p class="lead">Un vestidor no es solo un espacio de almacenamiento: es un ritual cotidiano. Diseñamos y fabricamos closets y dressing rooms de lujo que combinan funcionalidad europea con la elegancia que merece su hogar en la Riviera Maya.</p>
   <div style="display:flex;gap:16px;flex-wrap:wrap">
-    <a href="https://wa.me/529843121942?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20para%20vestidor." class="btn-wa" target="_blank" rel="noopener">💬 Presupuesto gratuito</a>
+    <a href="https://wa.me/529841361214?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20para%20vestidor." class="btn-wa" target="_blank" rel="noopener">💬 Presupuesto gratuito</a>
     <a href="../realizaciones/" class="btn-secondary">Ver nuestras realizaciones</a>
   </div>
 </div>
@@ -689,7 +689,7 @@ def page_closets():
     <h2>Su vestidor de ensueño,<br><em>fabricado a medida</em></h2>
     <p>Visita técnica gratuita · Diseño 3D · Presupuesto sin compromiso</p>
     <div class="cta-buttons">
-      <a href="https://wa.me/529843121942?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20para%20vestidor." class="btn-wa" target="_blank" rel="noopener">💬 Contactar por WhatsApp</a>
+      <a href="https://wa.me/529841361214?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20para%20vestidor." class="btn-wa" target="_blank" rel="noopener">💬 Contactar por WhatsApp</a>
       <a href="../contacto/" class="btn-secondary">Formulario de contacto</a>
     </div>
   </div>
@@ -768,7 +768,7 @@ def page_realizaciones():
   <h2>¿Le gustaría su proyecto<br><em>en nuestro portfolio</em>?</h2>
   <p style="font-size:15px;line-height:1.9;opacity:.75;max-width:620px;margin-bottom:36px">Cada cliente Ka'ax Creación recibe un trabajo artesanal único. Contacte con nosotros para discutir su proyecto y obtener un presupuesto gratuito.</p>
   <div class="cta-buttons" style="justify-content:flex-start">
-    <a href="https://wa.me/529843121942?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20gratuito." class="btn-wa" target="_blank" rel="noopener">💬 Contactar por WhatsApp</a>
+    <a href="https://wa.me/529841361214?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20gratuito." class="btn-wa" target="_blank" rel="noopener">💬 Contactar por WhatsApp</a>
     <a href="../contacto/" class="btn-secondary">Formulario de contacto</a>
   </div>
 </div>
@@ -877,7 +877,7 @@ def page_metodo():
     <h2>Comencemos su<br><em>proyecto</em></h2>
     <p>Visita técnica gratuita · Diseño 3D · Sin compromiso</p>
     <div class="cta-buttons">
-      <a href="https://wa.me/529843121942?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20empezar%20un%20proyecto." class="btn-wa" target="_blank" rel="noopener">💬 Contactar por WhatsApp</a>
+      <a href="https://wa.me/529841361214?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20empezar%20un%20proyecto." class="btn-wa" target="_blank" rel="noopener">💬 Contactar por WhatsApp</a>
       <a href="../contacto/" class="btn-secondary">Formulario de contacto</a>
     </div>
   </div>
@@ -993,7 +993,7 @@ def page_nosotros():
     <h2>Confienos su<br><em>proyecto</em></h2>
     <p>Un artesano formado en Francia, en su hogar de la Riviera Maya</p>
     <div class="cta-buttons">
-      <a href="https://wa.me/529843121942?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20hablar%20de%20un%20proyecto." class="btn-wa" target="_blank" rel="noopener">💬 Contactar por WhatsApp</a>
+      <a href="https://wa.me/529841361214?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20hablar%20de%20un%20proyecto." class="btn-wa" target="_blank" rel="noopener">💬 Contactar por WhatsApp</a>
       <a href="../contacto/" class="btn-secondary">Formulario de contacto</a>
     </div>
   </div>
@@ -1037,7 +1037,7 @@ def page_contacto():
       <p style="font-size:15px;line-height:1.9;opacity:.75;margin-bottom:32px">La forma más rápida de obtener un presupuesto es contactarnos por WhatsApp. Respondemos en menos de 2 horas en horario laboral (lun–sáb, 8h–20h).</p>
 
       <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:40px">
-        <a href="https://wa.me/529843121942?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20gratuito." class="btn-wa" target="_blank" rel="noopener" style="justify-content:center">💬 +52 984 312 19 42 — WhatsApp</a>
+        <a href="https://wa.me/529841361214?text=Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20un%20presupuesto%20gratuito." class="btn-wa" target="_blank" rel="noopener" style="justify-content:center">💬 +52 984 136 12 14 — WhatsApp</a>
       </div>
 
       <div style="border-top:1px solid rgba(201,168,76,.2);padding-top:32px">
@@ -1527,7 +1527,7 @@ def page_zone(slug, data):
       "@id": "https://kaaxcreacion.com/#business",
       "name": "Ka'ax Creación",
       "url": "https://kaaxcreacion.com",
-      "telephone": "+529843121942",
+      "telephone": "+529841361214",
       "address": {{
         "@type": "PostalAddress",
         "streetAddress": "Playa del Carmen",

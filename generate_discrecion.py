@@ -55,7 +55,7 @@ langs = {
         'cta_eyebrow': 'Proyecto privado',
         'cta_h2': "¿Tiene algo que<br><em>proteger en privado?</em>",
         'cta_body': 'Hablemos de su proyecto en la más estricta confidencialidad. Presupuesto gratuito, sin compromiso.',
-        'cta_wa': '📱 +52 984 312 1942 · WhatsApp',
+        'cta_wa': '📱 +52 984 136 12 14 · WhatsApp',
         'footer_desc': "Carpintería europea de lujo a medida, fabricada en Playa del Carmen. Formado por los Compagnons du Tour de France — Major de promoción 2023.",
         'footer_maya': "Ka'ax — «bosque · madera» en maya",
         'footer_services_title': 'Servicios',
@@ -71,7 +71,7 @@ langs = {
         'breadcrumb_home': 'Inicio',
         'breadcrumb_page': 'Espacios de Discreción',
         'lang_active_text': 'Español',
-        'wa_text': '5219843121942',
+        'wa_text': '5219841361214',
         'wa_msg': 'Hola%20Ka%27ax%20Creaci%C3%B3n%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20espacios%20de%20discreci%C3%B3n.',
     },
     'fr': {
@@ -122,7 +122,7 @@ langs = {
         'cta_eyebrow': 'Projet privé',
         'cta_h2': "Avez-vous quelque chose<br><em>à protéger en privé ?</em>",
         'cta_body': 'Parlons de votre projet dans la plus stricte confidentialité. Devis gratuit, sans engagement.',
-        'cta_wa': '📱 +52 984 312 1942 · WhatsApp',
+        'cta_wa': '📱 +52 984 136 12 14 · WhatsApp',
         'footer_desc': "Menuiserie européenne de luxe sur mesure, fabriquée à Playa del Carmen. Formé par les Compagnons du Tour de France — Major de promotion 2023.",
         'footer_maya': "Ka'ax — «forêt · bois» en maya",
         'footer_services_title': 'Services',
@@ -138,7 +138,7 @@ langs = {
         'breadcrumb_home': 'Accueil',
         'breadcrumb_page': 'Espaces de Discrétion',
         'lang_active_text': 'Français',
-        'wa_text': '5219843121942',
+        'wa_text': '5219841361214',
         'wa_msg': 'Bonjour%20Ka%27ax%20Cr%C3%A9ation%2C%20je%20souhaite%20des%20informations%20sur%20les%20espaces%20de%20discr%C3%A9tion.',
     },
     'en': {
@@ -189,7 +189,7 @@ langs = {
         'cta_eyebrow': 'Private project',
         'cta_h2': "Do you have something<br><em>to protect privately?</em>",
         'cta_body': "Let's talk about your project in the strictest confidence. Free quote, no commitment.",
-        'cta_wa': '📱 +52 984 312 1942 · WhatsApp',
+        'cta_wa': '📱 +52 984 136 12 14 · WhatsApp',
         'footer_desc': "Luxury European custom carpentry, crafted in Playa del Carmen. Trained by the Compagnons du Tour de France — Top of class 2023.",
         'footer_maya': "Ka'ax — «forest · wood» in Maya",
         'footer_services_title': 'Services',
@@ -205,7 +205,7 @@ langs = {
         'breadcrumb_home': 'Home',
         'breadcrumb_page': 'Hidden Compartments',
         'lang_active_text': 'English',
-        'wa_text': '5219843121942',
+        'wa_text': '5219841361214',
         'wa_msg': 'Hello%20Ka%27ax%20Creaci%C3%B3n%2C%20I%27d%20like%20information%20about%20hidden%20compartments.',
     },
     'de': {
@@ -256,7 +256,7 @@ langs = {
         'cta_eyebrow': 'Privates Projekt',
         'cta_h2': "Haben Sie etwas,<br><em>das Sie schützen möchten?</em>",
         'cta_body': 'Sprechen wir über Ihr Projekt in strikter Vertraulichkeit. Kostenloses Angebot, unverbindlich.',
-        'cta_wa': '📱 +52 984 312 1942 · WhatsApp',
+        'cta_wa': '📱 +52 984 136 12 14 · WhatsApp',
         'footer_desc': "Europäische Luxus-Tischlerei nach Maß, gefertigt in Playa del Carmen. Ausgebildet von den Compagnons du Tour de France — Jahrgangsbester 2023.",
         'footer_maya': "Ka'ax — «Wald · Holz» auf Maya",
         'footer_services_title': 'Leistungen',
@@ -272,7 +272,7 @@ langs = {
         'breadcrumb_home': 'Startseite',
         'breadcrumb_page': 'Geheimfächer',
         'lang_active_text': 'Deutsch',
-        'wa_text': '5219843121942',
+        'wa_text': '5219841361214',
         'wa_msg': 'Hallo%20Ka%27ax%20Creaci%C3%B3n%2C%20ich%20m%C3%B6chte%20Infos%20zu%20Geheimf%C3%A4chern.',
     },
     'it': {
@@ -323,7 +323,7 @@ langs = {
         'cta_eyebrow': 'Progetto privato',
         'cta_h2': "Avete qualcosa<br><em>da proteggere in privato?</em>",
         'cta_body': 'Parliamo del vostro progetto nella massima riservatezza. Preventivo gratuito, senza impegno.',
-        'cta_wa': '📱 +52 984 312 1942 · WhatsApp',
+        'cta_wa': '📱 +52 984 136 12 14 · WhatsApp',
         'footer_desc': "Falegnameria europea di lusso su misura, realizzata a Playa del Carmen. Formato dai Compagnons du Tour de France — Primo della promozione 2023.",
         'footer_maya': "Ka'ax — «foresta · legno» in maya",
         'footer_services_title': 'Servizi',
@@ -339,7 +339,7 @@ langs = {
         'breadcrumb_home': 'Home',
         'breadcrumb_page': 'Vani Segreti',
         'lang_active_text': 'Italiano',
-        'wa_text': '5219843121942',
+        'wa_text': '5219841361214',
         'wa_msg': 'Salve%20Ka%27ax%20Creaci%C3%B3n%2C%20vorrei%20informazioni%20sui%20vani%20segreti.',
     },
     'pt': {
@@ -390,7 +390,7 @@ langs = {
         'cta_eyebrow': 'Projeto privado',
         'cta_h2': "Tem algo que precisa<br><em>proteger em privado?</em>",
         'cta_body': 'Vamos conversar sobre seu projeto em total confidencialidade. Orçamento grátis, sem compromisso.',
-        'cta_wa': '📱 +52 984 312 1942 · WhatsApp',
+        'cta_wa': '📱 +52 984 136 12 14 · WhatsApp',
         'footer_desc': "Carpintaria europeia de luxo sob medida, fabricada em Playa del Carmen. Formado pelos Compagnons du Tour de France — Primeiro da turma 2023.",
         'footer_maya': "Ka'ax — «floresta · madeira» em maia",
         'footer_services_title': 'Serviços',
@@ -406,7 +406,7 @@ langs = {
         'breadcrumb_home': 'Início',
         'breadcrumb_page': 'Espaços Secretos',
         'lang_active_text': 'Português',
-        'wa_text': '5219843121942',
+        'wa_text': '5219841361214',
         'wa_msg': 'Ol%C3%A1%20Ka%27ax%20Creaci%C3%B3n%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20espa%C3%A7os%20secretos.',
     },
     'ru': {
@@ -457,7 +457,7 @@ langs = {
         'cta_eyebrow': 'Частный проект',
         'cta_h2': "Есть что-то ценное,<br><em>что нужно защитить?</em>",
         'cta_body': 'Поговорим о вашем проекте в строжайшей конфиденциальности. Бесплатный расчёт, без обязательств.',
-        'cta_wa': '📱 +52 984 312 1942 · WhatsApp',
+        'cta_wa': '📱 +52 984 136 12 14 · WhatsApp',
         'footer_desc': "Мебель европейского класса люкс на заказ, изготовленная в Плая-дель-Кармен. Подготовлен мастерами Compagnons du Tour de France — лучший выпускник 2023.",
         'footer_maya': "Ka'ax — «лес · дерево» на языке майя",
         'footer_services_title': 'Услуги',
@@ -473,7 +473,7 @@ langs = {
         'breadcrumb_home': 'Главная',
         'breadcrumb_page': 'Скрытые тайники',
         'lang_active_text': 'Русский',
-        'wa_text': '5219843121942',
+        'wa_text': '5219841361214',
         'wa_msg': '%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%20%D1%81%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D1%85%20%D0%BE%D1%82%D1%81%D0%B5%D0%BA%D0%B0%D1%85.',
     },
 }
@@ -537,12 +537,12 @@ def nav_html(t, depth):
         {dd_items}
       </div>
     </div>
-    <a href="https://wa.me/529843121942?text={t["nav_cta_wa"]}" target="_blank" rel="noopener" class="nav-cta">{t["nav_cta_text"]}</a>
+    <a href="https://wa.me/529841361214?text={t["nav_cta_wa"]}" target="_blank" rel="noopener" class="nav-cta">{t["nav_cta_text"]}</a>
   </div>
 </nav>
 <div class="nav-mobile-menu" id="navMobileMenu" role="navigation">
   {mobile_links}
-  <a href="https://wa.me/529843121942?text={t["nav_cta_wa"]}" class="nav-mobile-cta" target="_blank" rel="noopener">{t["mobile_cta"]}</a>
+  <a href="https://wa.me/529841361214?text={t["nav_cta_wa"]}" class="nav-mobile-cta" target="_blank" rel="noopener">{t["mobile_cta"]}</a>
 </div>'''
 
 def feat_items_html(feats):
@@ -814,7 +814,7 @@ def build_page(lang_code, t, depth):
     <li><a href="/blog/maderas-clima-tropical-riviera-maya.html">Maderas Tropicales</a></li>
   </ul></div>
   <div class="footer-col"><h4>{t["footer_contact_title"]}</h4><ul>
-    <li><a href="https://wa.me/529843121942" target="_blank" rel="noopener">💬 +52 984 312 19 42</a></li>
+    <li><a href="https://wa.me/529841361214" target="_blank" rel="noopener">💬 +52 984 136 12 14</a></li>
     <li><a href="{('../' * depth) + '../contacto/' if depth < 2 else '../../contacto/'}">Presupuesto</a></li>
     <li>Instagram @kaaxcreation</li>
   </ul></div>

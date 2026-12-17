@@ -86,7 +86,7 @@ WA_MSGS = {
 }
 
 def wa_url_lang(lang):
-    return f"https://wa.me/529843121942?text={WA_MSGS[lang]}"
+    return f"https://wa.me/529841361214?text={WA_MSGS[lang]}"
 
 # ═══════════════════════════════════════════════════════════════
 # LANG DROPDOWN — VERSION MULTILINGUE COMPLÈTE
@@ -250,7 +250,7 @@ def footer_html_lang(lang, root_prefix):
     <li><a href="/blog/tendencias-2026-cocinas-lujo-riviera-maya.html">Tendencias 2026</a></li>
   </ul></div>
   <div class="footer-col"><h4>{fl["contact"]}</h4><ul>
-    <li><a href="{wa}" target="_blank" rel="noopener">💬 +52 984 312 19 42</a></li>
+    <li><a href="{wa}" target="_blank" rel="noopener">💬 +52 984 136 12 14</a></li>
     <li><a href="{root_prefix}contacto/{lang}/">{fl["devis"]}</a></li>
     <li>Instagram @kaaxcreation</li>
     <li>YouTube Ka'ax Creación</li>
