@@ -173,6 +173,9 @@ def build(lang):
     out = f"{BASE}/{SLUG}/index.html" if lang == 'es' else f"{BASE}/{SLUG}/{lang}/index.html"
     import os
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    _t = list(re.finditer(r'<div class="ticker-wrap".*?</div>\s*</div>', s, re.S))
+    for _m in reversed(_t[1:]):
+        s = s[:_m.start()] + s[_m.end():]
     open(out, 'w', encoding='utf-8').write(s)
     return out
 
