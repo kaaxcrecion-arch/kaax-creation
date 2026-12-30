@@ -41,6 +41,129 @@ jobs:
                   path.write_bytes(body)
                   changed += 1
           print(f'Ka’ax contact applied to {changed} tracked files')
+          # Descriptive image metadata for verified editorial assets only.
+          # Keep images, credits, page copy and all non-image attributes unchanged.
+          import html
+          from pathlib import PurePosixPath
+          languages = ('es', 'en', 'fr', 'de', 'it', 'pt', 'ru')
+          rows = """02-materiales-y-presupuesto-cocina.png|Personas revisando un plano y muestras de acabados|People reviewing a plan and finish samples|Personnes examinant un plan et des échantillons de finition|Personen prüfen einen Grundriss und Oberflächenmuster|Persone che esaminano un progetto e campioni di finiture|Pessoas analisando uma planta e amostras de acabamentos|Люди изучают план и образцы отделки
+          adn-detail.jpg|Mueble de listones de madera con tiradores metálicos|Wood slat cabinet with metal handles|Meuble à lattes de bois et poignées métalliques|Holzlamellenmöbel mit Metallgriffen|Mobile a listelli di legno con maniglie metalliche|Móvel ripado de madeira com puxadores metálicos|Мебель с деревянными рейками и металлическими ручками
+          cachette-01.png|Cajón cerrado en un mueble de acabado madera|Closed drawer in a wood-finish cabinet|Tiroir fermé dans un meuble finition bois|Geschlossene Schublade in einem Möbel mit Holzdekor|Cassetto chiuso in un mobile con finitura legno|Gaveta fechada em móvel com acabamento amadeirado|Закрытый ящик в мебели с отделкой под дерево
+          cachette-02.png|Compartimento interior oculto en un mueble|Concealed inner cabinet compartment|Compartiment intérieur dissimulé dans un meuble|Verborgenes Innenfach eines Möbels|Vano interno nascosto in un mobile|Compartimento interno oculto em um móvel|Скрытое внутреннее отделение мебели
+          cachette-03.png|Detalle de compartimento con panel de madera|Detail of a compartment with a wood panel|Détail d'un compartiment avec panneau bois|Detail eines Fachs mit Holzplatte|Dettaglio di un vano con pannello in legno|Detalhe de compartimento com painel de madeira|Деталь отделения с деревянной панелью
+          cajon-organizador-madera-cocina.jpg|Cajón abierto con organizador de madera|Open drawer with wooden organiser|Tiroir ouvert avec organiseur en bois|Offene Schublade mit Holzeinsatz|Cassetto aperto con divisorio in legno|Gaveta aberta com organizador de madeira|Открытый ящик с деревянным органайзером
+          closet-interior-estantes.jpg|Interior de armario con estantes abiertos|Wardrobe interior with open shelves|Intérieur de placard avec étagères ouvertes|Schrankinneres mit offenen Regalböden|Interno di armadio con ripiani aperti|Interior do armário com prateleiras abertas|Внутреннее пространство шкафа с открытыми полками
+          closet-nogal-dormitorio.jpg|Armario con frentes oscuros de madera en recámara|Bedroom wardrobe with dark wood fronts|Placard de chambre à façades bois foncé|Schlafzimmerschrank mit dunklen Holzfronten|Armadio da camera con ante in legno scuro|Armário de quarto com frentes de madeira escura|Шкаф в спальне с тёмными деревянными фасадами
+          closet-roble-pasillo-playa-del-carmen.jpg|Pasillo con armarios de madera y cajones|Hallway lined with wooden wardrobes and drawers|Couloir bordé de placards en bois et tiroirs|Flur mit Holzschränken und Schubladen|Corridoio con armadi in legno e cassetti|Corredor com armários de madeira e gavetas|Коридор с деревянными шкафами и ящиками
+          cocina-abierta-sala-comedor.jpg|Cocina negra con isla abierta al comedor|Black kitchen with island open to dining area|Cuisine noire avec îlot ouverte sur la salle à manger|Schwarze Küche mit Insel offen zum Essbereich|Cucina nera con isola aperta sulla sala da pranzo|Cozinha preta com ilha aberta para a sala de jantar|Чёрная кухня с островом рядом с обеденной зоной
+          cocina-en-l-granito-negro.jpg|Cocina en L con cubierta oscura veteada|L-shaped kitchen with a dark veined worktop|Cuisine en L avec plan de travail sombre veiné|L-Küche mit dunkler gemaserter Arbeitsplatte|Cucina a L con piano scuro venato|Cozinha em L com bancada escura e veios|Г-образная кухня с тёмной столешницей с прожилками
+          cocina-integral-departamento-playa-del-carmen-cajon.jpg|Cajón con organizador de madera en isla de cocina|Kitchen island drawer with wooden organiser|Tiroir d'îlot de cuisine avec organiseur en bois|Schublade in der Kücheninsel mit Holzeinsatz|Cassetto dell'isola con divisorio in legno|Gaveta da ilha com organizador de madeira|Ящик кухонного острова с деревянным органайзером
+          cocina-integral-departamento-playa-del-carmen-electrodomesticos.jpg|Electrodomésticos empotrados bajo cubierta de isla|Built-in appliances beneath an island worktop|Électroménager encastré sous le plan de l'îlot|Einbaugeräte unter der Arbeitsplatte einer Kochinsel|Elettrodomestici a incasso sotto il piano dell'isola|Eletrodomésticos embutidos sob a bancada da ilha|Встроенная техника под столешницей кухонного острова
+          cocina-integral-departamento-playa-del-carmen-portada.jpg|Cocina con isla oscura y gabinetes de madera|Kitchen with dark island and wood cabinets|Cuisine avec îlot sombre et meubles en bois|Küche mit dunkler Insel und Holzschränken|Cucina con isola scura e mobili in legno|Cozinha com ilha escura e armários de madeira|Кухня с тёмным островом и деревянными шкафами
+          cocina-integrale-villa-tropical.jpg|Cocina con isla clara y ventanales al jardín|Kitchen with light island and garden-facing windows|Cuisine avec îlot clair et baies vitrées sur le jardin|Küche mit heller Insel und Fenstern zum Garten|Cucina con isola chiara e vetrate sul giardino|Cozinha com ilha clara e janelas voltadas para o jardim|Кухня со светлым островом и окнами в сад
+          cocina-isla-piedra-clara.jpg|Isla de cocina clara con lámparas colgantes|Light kitchen island with pendant lighting|Îlot de cuisine clair avec suspensions|Helle Kücheninsel mit Pendelleuchten|Isola da cucina chiara con lampade a sospensione|Ilha de cozinha clara com luminárias pendentes|Светлый кухонный остров с подвесными светильниками
+          cocina-luxe-marbres-ilot.jpg|Cocina negra con isla clara veteada|Black kitchen with a light veined island|Cuisine noire avec îlot clair veiné|Schwarze Küche mit heller gemaserter Insel|Cucina nera con isola chiara venata|Cozinha preta com ilha clara e veios|Чёрная кухня со светлым островом с прожилками
+          cocina-negra-mate-roble-isla.jpg|Cocina de frentes negros, madera e isla oscura|Kitchen with black fronts, wood and dark island|Cuisine avec façades noires, bois et îlot sombre|Küche mit schwarzen Fronten, Holz und dunkler Insel|Cucina con frontali neri, legno e isola scura|Cozinha com frentes pretas, madeira e ilha escura|Кухня с чёрными фасадами, деревом и тёмным островом
+          cocina-negra-suspensiones-bambu.jpg|Cocina negra con lámparas cálidas sobre la isla|Black kitchen with warm pendant lights above the island|Cuisine noire avec suspensions chaudes au-dessus de l'îlot|Schwarze Küche mit warmen Pendelleuchten über der Insel|Cucina nera con lampade calde sopra l'isola|Cozinha preta com luminárias quentes sobre a ilha|Чёрная кухня с тёплыми подвесными светильниками над островом
+          cocina-noire-ilot-marbre.jpg|Isla negra veteada junto a una escalera blanca|Black veined island beside a white staircase|Îlot noir veiné près d'un escalier blanc|Schwarze gemaserte Insel neben einer weißen Treppe|Isola nera venata accanto a una scala bianca|Ilha preta com veios junto a uma escada branca|Чёрный остров с прожилками рядом с белой лестницей
+          horno-integrado-cubierta-piedra.jpg|Horno integrado bajo la cubierta clara de la isla|Built-in oven beneath a light island worktop|Four encastré sous le plan clair de l'îlot|Einbauofen unter der hellen Inselarbeitsplatte|Forno a incasso sotto il piano chiaro dell'isola|Forno embutido sob a bancada clara da ilha|Встроенная духовка под светлой столешницей острова
+          new-buffet-chene.jpg|Mueble bajo de madera con cajones y superficie clara|Low wood cabinet with drawers and light top|Meuble bas en bois avec tiroirs et dessus clair|Niedriges Holzmöbel mit Schubladen und heller Platte|Mobile basso in legno con cassetti e piano chiaro|Móvel baixo de madeira com gavetas e tampo claro|Низкая деревянная тумба с ящиками и светлой поверхностью
+          new-chambre-bois.jpg|Recámara con mueble TV de madera y cajones|Bedroom with wood TV cabinet and drawers|Chambre avec meuble TV en bois et tiroirs|Schlafzimmer mit TV-Holzmöbel und Schubladen|Camera con mobile TV in legno e cassetti|Quarto com móvel de TV em madeira e gavetas|Спальня с деревянной ТВ-тумбой и ящиками
+          new-chambre-gris.jpg|Armario gris con nicho de TV y cajones|Grey wardrobe with TV niche and drawers|Placard gris avec niche TV et tiroirs|Grauer Schrank mit TV-Nische und Schubladen|Armadio grigio con nicchia TV e cassetti|Armário cinza com nicho de TV e gavetas|Серый шкаф с нишей для телевизора и ящиками
+          new-cuisine-marbre.jpg|Cocina de gabinetes negros e isla clara veteada|Kitchen with black cabinets and a light veined island|Cuisine avec meubles noirs et îlot clair veiné|Küche mit schwarzen Schränken und heller gemaserter Insel|Cucina con mobili neri e isola chiara venata|Cozinha com armários pretos e ilha clara com veios|Кухня с чёрными шкафами и светлым островом с прожилками
+          new-cuisine-noire.jpg|Cocina negra con isla y muebles altos de madera|Black kitchen with island and wood wall cabinets|Cuisine noire avec îlot et meubles hauts en bois|Schwarze Küche mit Insel und Holzoberschränken|Cucina nera con isola e pensili in legno|Cozinha preta com ilha e armários superiores de madeira|Чёрная кухня с островом и верхними деревянными шкафами
+          new-cuisine-piscine.jpg|Cocina con isla clara y ventanales al jardín|Kitchen with light island and garden-facing windows|Cuisine avec îlot clair et baies vitrées sur le jardin|Küche mit heller Insel und Fenstern zum Garten|Cucina con isola chiara e vetrate sul giardino|Cozinha com ilha clara e janelas voltadas para o jardim|Кухня со светлым островом и окнами в сад
+          new-salon-panorama.jpg|Sala, comedor y cocina negra en espacio abierto|Open-plan living room, dining area and black kitchen|Salon, salle à manger et cuisine noire en espace ouvert|Offener Wohn- und Essbereich mit schwarzer Küche|Soggiorno, sala da pranzo e cucina nera in ambiente aperto|Sala de estar, jantar e cozinha preta em ambiente aberto|Гостиная, столовая и чёрная кухня в открытом пространстве
+          new-villa-open.jpg|Sala y comedor abiertos hacia una cocina con isla|Living and dining areas open to an island kitchen|Salon et salle à manger ouverts sur une cuisine avec îlot|Wohn- und Essbereich offen zur Küche mit Insel|Soggiorno e sala da pranzo aperti su cucina con isola|Sala de estar e jantar abertas para cozinha com ilha|Гостиная и столовая, открытые к кухне с островом
+          portfolio-1.jpg|Cubierta negra veteada y gabinetes de madera|Dark veined worktop and wood cabinets|Plan de travail noir veiné et meubles en bois|Dunkle gemaserte Arbeitsplatte und Holzschränke|Piano nero venato e mobili in legno|Bancada preta com veios e armários de madeira|Чёрная столешница с прожилками и деревянные шкафы
+          portfolio-2.jpg|Mueble de listones de madera con nicho abierto|Wood slat cabinet with open niche|Meuble à lattes de bois avec niche ouverte|Holzlamellenmöbel mit offener Nische|Mobile a listelli di legno con nicchia aperta|Móvel ripado de madeira com nicho aberto|Мебель с деревянными рейками и открытой нишей
+          portfolio-4.jpg|Cocina con isla clara junto a sala y comedor|Kitchen with light island beside living and dining areas|Cuisine avec îlot clair près du salon et de la salle à manger|Küche mit heller Insel neben Wohn- und Essbereich|Cucina con isola chiara accanto a soggiorno e zona pranzo|Cozinha com ilha clara ao lado da sala de estar e jantar|Кухня со светлым островом рядом с гостиной и столовой
+          portfolio-5.jpg|Detalle de puerta y marco de madera|Detail of a wooden door and frame|Détail de porte et cadre en bois|Detail einer Holztür mit Rahmen|Dettaglio di porta e telaio in legno|Detalhe de porta e batente de madeira|Деталь деревянной двери и дверной коробки
+          real-bisagra-cierre-suave.jpg|Detalle de bisagra metálica de un gabinete|Detail of a metal cabinet hinge|Détail de charnière métallique d'un meuble|Detail eines Metallscharniers am Schrank|Dettaglio di cerniera metallica di un mobile|Detalhe de dobradiça metálica de armário|Деталь металлической петли шкафа
+          real-canto-detalle.jpg|Detalle del canto de un panel de acabado madera|Edge detail of a wood-finish panel|Détail du chant d'un panneau finition bois|Kantendetail einer Platte mit Holzdekor|Dettaglio del bordo di un pannello con finitura legno|Detalhe da borda de um painel com acabamento amadeirado|Деталь кромки панели с отделкой под дерево
+          real-cocina-frentes-chene.jpg|Cocina con frentes negros y armarios altos de madera|Kitchen with black fronts and wood wall units|Cuisine avec façades noires et meubles hauts en bois|Küche mit schwarzen Fronten und Holzoberschränken|Cucina con frontali neri e pensili in legno|Cozinha com frentes pretas e armários superiores de madeira|Кухня с чёрными фасадами и верхними деревянными шкафами
+          real-cocina-negra-isla.jpg|Cocina negra con isla y bancos claros|Black kitchen with an island and light stools|Cuisine noire avec îlot et tabourets clairs|Schwarze Küche mit Insel und hellen Hockern|Cucina nera con isola e sgabelli chiari|Cozinha preta com ilha e banquetas claras|Чёрная кухня с островом и светлыми стульями
+          real-corredera-cajon.jpg|Detalle de corredera metálica de cajón|Detail of a metal drawer runner|Détail de coulisse métallique de tiroir|Detail einer Metallschubladenführung|Dettaglio di guida metallica del cassetto|Detalhe de corrediça metálica de gaveta|Деталь металлической направляющей ящика
+          real-herrajes-bisagra.jpg|Cajón abierto de acabado gris en un armario|Open grey-finish drawer in a cabinet|Tiroir ouvert finition grise dans un meuble|Offene Schublade mit grauer Oberfläche in einem Schrank|Cassetto aperto con finitura grigia in un mobile|Gaveta aberta com acabamento cinza em armário|Открытый ящик с серой отделкой в шкафу
+          real-melamina-chene-noir.jpg|Detalle de panel claro con veta de madera y borde negro|Detail of light wood-grain panel with black edge|Détail d'un panneau clair aspect bois avec bord noir|Detail einer hellen Holzdekorplatte mit schwarzer Kante|Dettaglio di pannello chiaro effetto legno con bordo nero|Detalhe de painel claro com veios de madeira e borda preta|Деталь светлой панели с текстурой дерева и чёрной кромкой
+          service-vestidor.jpg|Armario de listones de madera de piso a techo|Floor-to-ceiling wood slat wardrobe|Placard à lattes de bois du sol au plafond|Raumhoher Schrank aus Holzlamellen|Armadio a listelli di legno dal pavimento al soffitto|Armário ripado de madeira do piso ao teto|Шкаф с деревянными рейками от пола до потолка"""
+          descriptions = {}
+          for row in rows.splitlines():
+              image, *labels = row.split('|')
+              assert len(labels) == len(languages)
+              descriptions[image] = dict(zip(languages, labels))
+          img_pattern = re.compile(r'<img\b[^>]*>', re.I)
+          attr_pattern = re.compile(r'\b(src|alt|title)\s*=\s*"([^"]*)"', re.I)
+          lang_pattern = re.compile(r'<html\b[^>]*\blang="([a-zA-Z-]+)"', re.I)
+          html_files = [pathlib.Path(n) for n in subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0') if n.endswith('.html')]
+          # Localized pages sometimes copied the same Spanish ALT verbatim.
+          spanish = set()
+          for path in html_files:
+              body = path.read_text(encoding='utf-8')
+              lang = lang_pattern.search(body)
+              if lang and lang.group(1).split('-')[0].lower() == 'es':
+                  for tag in img_pattern.findall(body):
+                      attrs = dict(attr_pattern.findall(tag))
+                      if attrs.get('alt'):
+                          spanish.add((PurePosixPath(attrs.get('src', '')).name, html.unescape(attrs['alt'])))
+          always_inadequate = {
+              'portfolio-5.jpg', 'portfolio-4.jpg', 'real-herrajes-bisagra.jpg',
+              'real-melamina-chene-noir.jpg',
+          }
+          bad_terms = {
+              'adn-detail.jpg': r'artesan[ií]a Ka|compartimento oculto',
+              'new-chambre-bois.jpg': r'walk.in|begehbar|dressing|гардеробная',
+              'new-chambre-gris.jpg': r'walk.in|begehbar|гардеробная|closet a medida blanco',
+              'real-cocina-negra-isla.jpg': r'materiales y presupuesto',
+              '02-materiales-y-presupuesto-cocina.png': r'matériaux et ferrures',
+              'new-cuisine-piscine.jpg': r'travertin|травертин|travertim',
+              'cocina-integrale-villa-tropical.jpg': r'vestidor|falegname|armadio|carpintero|schreiner|handwerksdetail|carpenter|menuisier|marceneiro|столяра|quels bois|which woods|welche hölzer|quali legni|quais madeiras|какие породы|tendencias|tendances|trends|tendenze|тенденции|resultado final|résultat final|final result|risultato finale|fertig gestellte',
+              'cocina-luxe-marbres-ilot.jpg': r'closet|dressing|encimera|taller|tendencias|tendances|trends|tendenze|тренды|maßgefertigte einbauküchen|custom kitchens in|cuisines intégrées sur mesure à|cucine integrate su misura a|cozinhas planejadas sob medida em|кухни на заказ в',
+              'cocina-noire-ilot-marbre.jpg': r'vestidor|dressing|walk.in|ankleideräume|cabine armadio|closets sob medida|гардеробные|taller|atelier|workshop|werkstatt|laboratorio|traitée|weiß|white|investition|investment|investissement|investimento|инвестиция',
+              'cajon-organizador-madera-cocina.jpg': r'\?|checklist|checkliste|lista para|liste pour|lista per|lista para|список|angebot|quote|devis|preventivo|orçamento|смете',
+              'closet-roble-pasillo-playa-del-carmen.jpg': r'gu[ií]a|guide|ratgeber|руководство|guida',
+              'cocina-en-l-granito-negro.jpg': r' o con isla| or island| ou avec îlot| oder küche mit insel| o con isola| ou com ilha| или с островом',
+              'cocina-isla-piedra-clara.jpg': r'\?|cuánto cuesta|combien coûte|how much|was kostet|quanto costa|quanto custa|сколько стоит',
+              'cocina-negra-mate-roble-isla.jpg': r'c[oó]mo lograrla|comment la réussir|how to get it|so gelingt|come realizzarla|como acertar|как сделать',
+              'cocina-integral-departamento-playa-del-carmen-portada.jpg': r'que verificar|que vérifier|what to check|was sie|cosa verificare|что проверить|qué verificar',
+          }
+          metadata_counts = {'alt': 0, 'title': 0}
+          for path in html_files:
+              raw = path.read_bytes()
+              body = raw.decode('utf-8')
+              found_lang = lang_pattern.search(body)
+              if not found_lang:
+                  continue
+              locale = found_lang.group(1).split('-')[0].lower()
+              if locale not in languages:
+                  continue
+              def update_image(match):
+                  tag = match.group()
+                  attrs = dict(attr_pattern.findall(tag))
+                  photo = PurePosixPath(attrs.get('src', '')).name
+                  if photo not in descriptions:
+                      return tag
+                  label = descriptions[photo][locale]
+                  alt = html.unescape(attrs.get('alt', ''))
+                  bad_alt = (not alt or (locale != 'es' and (photo, alt) in spanish)
+                             or alt.casefold() in {"ka'ax creación portfolio", "ka'ax creación detail"}
+                             or photo in always_inadequate
+                             or bool(re.search(bad_terms.get(photo, r'(?!)'), alt, re.I)))
+                  escaped = html.escape(label, quote=True)
+                  if bad_alt:
+                      if 'alt' in attrs:
+                          tag = re.sub(r'(\balt\s*=\s*")[^"]*(")', lambda m: m.group(1)+escaped+m.group(2), tag, count=1, flags=re.I)
+                      else:
+                          tag = tag[:-1] + ' alt="' + escaped + '">'
+                      metadata_counts['alt'] += 1
+                  if 'title' not in attrs:
+                      tag = tag[:-1] + ' title="' + escaped + '">'
+                      metadata_counts['title'] += 1
+                  return tag
+              result = img_pattern.sub(update_image, body)
+              if result != body:
+                  path.write_bytes(result.encode('utf-8'))
+          print('Editorial image metadata:', metadata_counts)
           PY
       - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v3
