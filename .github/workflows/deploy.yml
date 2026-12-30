@@ -165,6 +165,8 @@ jobs:
                   path.write_bytes(result.encode('utf-8'))
           print('Editorial image metadata:', metadata_counts)
           PY
+      - name: Add page context to existing WhatsApp links
+        run: python .github/scripts/context-whatsapp.py --brand kaax --root . --sitemap ./sitemap.xml
       - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v3
         with:
